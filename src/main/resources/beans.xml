@@ -7,9 +7,22 @@
                            http://www.springframework.org/schema/util
                            http://www.springframework.org/schema/util/spring-util.xsd">
 
-    <bean id="student1" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Student">
-        <property name="id" value="1"/>
-        <property name="name" value="Đỗ Minh Hùng"/>
+<!--    Bài 1.1-->
+<!--    <bean id="student1" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Student">-->
+<!--        <property name="id" value="1"/>-->
+<!--        <property name="name" value="Đỗ Minh Hùng"/>-->
+<!--    </bean>-->
+
+<!--    Bài 1.2-->
+    <bean id="class1" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Class">
+        <property name="Id" value="KTPM17C"></property>
+        <property name="name" value="DHKTPM17C"></property>
     </bean>
+    <bean id="student2" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Student">
+        <property name="id" value="2"></property>
+        <property name="name" value="Đỗ Minh Hùng"></property>
+        <property name="myclass" ref="class1"></property>
+    </bean>
+
 
 </beans>

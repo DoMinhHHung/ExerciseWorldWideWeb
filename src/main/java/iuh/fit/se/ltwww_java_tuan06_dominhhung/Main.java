@@ -11,7 +11,7 @@ public class Main {
         context = new ClassPathXmlApplicationContext("beans.xml");
 
         // Nhớ import class Student đúng (đã import ở dòng đầu tiên)
-        Student student1 = context.getBean("student1", Student.class);
+        Student student1 = context.getBean("student2", Student.class);
         System.out.println(student1);
     }
 }
