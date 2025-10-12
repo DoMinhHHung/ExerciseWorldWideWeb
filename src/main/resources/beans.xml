@@ -48,31 +48,44 @@
 <!--    </bean>-->
 
 <!--    Bài 1.4-->
-    <bean id="address1" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Address">
-        <property name="street" value="Nguyễn Văn Bảo"></property>
-        <property name="city" value="HCM"></property>
-        <property name="country" value="Việt Nam"></property>
-    </bean>
+<!--    <bean id="address1" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Address">-->
+<!--        <property name="street" value="Nguyễn Văn Bảo"></property>-->
+<!--        <property name="city" value="HCM"></property>-->
+<!--        <property name="country" value="Việt Nam"></property>-->
+<!--    </bean>-->
 
-    <bean id="address2" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Address">
-        <property name="street" value="Nguyễn Thái Sơn"></property>
-        <property name="city" value="HCM"></property>
-        <property name="country" value="Việt Nam"></property>
-    </bean>
+<!--    <bean id="address2" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Address">-->
+<!--        <property name="street" value="Nguyễn Thái Sơn"></property>-->
+<!--        <property name="city" value="HCM"></property>-->
+<!--        <property name="country" value="Việt Nam"></property>-->
+<!--    </bean>-->
 
-    <bean id="person" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Person">
-        <property name="name" value="Do Minh Hùng"></property>
-        <property name="addresses">
+<!--    <bean id="person" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Person">-->
+<!--        <property name="name" value="Do Minh Hùng"></property>-->
+<!--        <property name="addresses">-->
+<!--            <list>-->
+<!--                <ref bean="address1"></ref>-->
+<!--                <ref bean="address1"></ref>-->
+<!--            </list>-->
+<!--        </property>-->
+<!--        <property name="email">-->
+<!--            <list>-->
+<!--                <value>a1@gmail.com</value>-->
+<!--                <value>a2@yomail.com</value>-->
+<!--            </list>-->
+<!--        </property>-->
+<!--    </bean>-->
+
+<!--Bài 1.5-->
+    <bean id="classProperties" class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+        <property name="locations">
             <list>
-                <ref bean="address1"></ref>
-                <ref bean="address1"></ref>
+                <value>classpath:class.properties</value>
             </list>
         </property>
-        <property name="email">
-            <list>
-                <value>a1@gmail.com</value>
-                <value>a2@yomail.com</value>
-            </list>
-        </property>
+    </bean>
+    <bean id="class2" class="iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Class">
+        <property name="id" value="DHKTPM"></property>
+        <property name="name" value="${className}"></property>
     </bean>
 </beans>
