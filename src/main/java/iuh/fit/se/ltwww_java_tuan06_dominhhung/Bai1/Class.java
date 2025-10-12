@@ -1,4 +1,4 @@
-package iuh.fit.se.ltwww_java_tuan06_dominhhung;
+package iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1;
 
 public class Class {
     private String id;

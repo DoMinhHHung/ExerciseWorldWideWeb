@@ -1,10 +1,10 @@
-package iuh.fit.se.ltwww_java_tuan06_dominhhung;
+package iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1;
 
 public class Student {
     private Long id;
     private String name;
-    private Class myclass;
-    public Student(Long id, String name, Class myclass) {
+    private iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Class myclass;
+    public Student(Long id, String name, iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Class myclass) {
         this.id = id;
         this.name = name;
     }
@@ -13,7 +13,7 @@ public class Student {
         return myclass;
     }
 
-    public void setMyclass(Class myclass) {
+    public void setMyclass(iuh.fit.se.ltwww_java_tuan06_dominhhung.Bai1.Class myclass) {
         this.myclass = myclass;
     }
 
